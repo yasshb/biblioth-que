@@ -1,0 +1,54 @@
+<nav>
+
+  <h1>{{ titre }}</h1>
+
+  <ul>
+    <li>
+      <a routerLink="/livres" routerLinkActive="actif">
+        Catalogue
+      </a>
+    </li>
+
+    <li>
+      <a
+        routerLink="/ajouter"
+        routerLinkActive="actif"
+        class="ajout">
+
+        + Ajouter un livre
+
+      </a>
+    </li>
+  </ul>
+
+  <div class="nav-right">
+
+    <span class="badge">
+      {{ totalLivres }} livre(s)
+    </span>
+
+    <div class="auth-buttons">
+
+      <button
+        *ngIf="!authService.estConnecte()"
+        (click)="authService.seConnecter()"
+        class="btn-login">
+
+        Se connecter
+
+      </button>
+
+      <button
+        *ngIf="authService.estConnecte()"
+        (click)="authService.seDeconnecter()"
+        class="btn-logout">
+
+        Se déconnecter
+
+      </button>
+
+    </div>
+
+  </div>
+
+</nav>

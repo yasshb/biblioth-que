@@ -1,0 +1,53 @@
+{
+  "livres": [
+    {
+      "id": 4,
+      "titre": "Refactoring",
+      "auteur": "Martin Fowler",
+      "annee": 2018,
+      "disponible": true
+    },
+    {
+      "titre": "Clean Code",
+      "auteur": "Robert C. Martin",
+      "annee": 2010,
+      "disponible": true,
+      "id": 6
+    },
+    {
+      "titre": "titre du livre ",
+      "auteur": "Martin",
+      "annee": 2026,
+      "disponible": true,
+      "id": 7
+    },
+    {
+      "titre": "Clean",
+      "auteur": "yasmine",
+      "annee": 2024,
+      "disponible": false,
+      "id": 8
+    },
+    {
+      "titre": "titre",
+      "auteur": "auteur du livre",
+      "annee": 2001,
+      "disponible": false,
+      "id": 10
+    },
+    {
+      "titre": "les jumelles",
+      "auteur": "luice",
+      "annee": 2006,
+      "disponible": true,
+      "id": 12
+    },
+    {
+      "titre": "lune ciel",
+      "auteur": "Freda",
+      "annee": 2000,
+      "disponible": true,
+      "id": 13
+    }
+  ]
+}
